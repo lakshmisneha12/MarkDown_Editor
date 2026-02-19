@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Simple Markdown Editor</title>
+    <link rel="stylesheet" href="markdown.css">
+</head>
+<body>
+
+<div class="app">
+
+    <header>
+        <h2>Markdown Editor</h2>
+        <button onclick="toggleFocus()">Focus Mode</button>
+        <button onclick="exportHTML()">Export HTML</button>
+    </header>
+
+    <div class="toolbar">
+        <button onclick="wrap('**')"><b>B</b></button>
+        <button onclick="wrap('*')"><i>I</i></button>
+        <button onclick="wrap('~~')">S</button>
+        <button onclick="insert('# ')">H1</button>
+        <button onclick="insert('## ')">H2</button>
+        <button onclick="insert('- ')">• List</button>
+        <button onclick="insert('1. ')">1. List</button>
+        <button onclick="insert('> ')">Quote</button>
+        <button onclick="insert('```\n\n```')">Code</button>
+        <button onclick="insert('| Col1 | Col2 |\n|---|---|\n| Data | Data |')">Table</button>
+    </div>
+
+    <div class="container">
+        <textarea id="editor" placeholder="Start typing Markdown..."></textarea>
+        <div id="preview"></div>
+    </div>
+
+</div>
+
+<script src="markdown.js"></script>
+</body>
+</html>
